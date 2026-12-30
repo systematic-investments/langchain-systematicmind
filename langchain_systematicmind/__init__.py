@@ -20,7 +20,7 @@ from langchain_systematicmind.tools import (
     SystematicMindSignalsTool,
 )
 
-__version__ = "0.2.0"
+__version__ = "0.2.1"
 __all__ = [
     "SYSTEMATICMIND_TOOLS",
     "SYSTEMATICMIND_X402_TOOLS",

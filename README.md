@@ -1,7 +1,7 @@
 
 ## Pay per call (x402) — no API key
 
-The `SystematicMindRegimeCheckTool` pays $0.05 USDC on Base per call over the open
+The `SystematicMindRegimeCheckTool` pays $0.01 USDC on Base per call over the open
 [x402](https://x402.org) protocol. No account, no API key: your agent's wallet pays and
 gets the answer in one HTTP exchange. Requires Python 3.10+.
 

@@ -296,7 +296,7 @@ SYSTEMATICMIND_TOOLS = [
 
 
 # ── PAY-PER-CALL (x402) ────────────────────────────────────────────────────────
-# No API key: each call pays $0.05 USDC on Base from the agent's own wallet.
+# No API key: each call pays $0.01 USDC on Base from the agent's own wallet.
 # Requires: pip install "langchain-systematicmind[x402]"  (Python 3.10+)
 
 _X402_URL = "https://systematicinvestments.co/x402/regime-check"
@@ -340,7 +340,7 @@ class SystematicMindRegimeCheckTool(BaseTool):
         "plus a status for four inputs: VIX/VIX3M term structure, recession probability, "
         "10Y-3M yield curve and the Sahm Rule, with an as_of timestamp. Updates once per US "
         "trading day after the close (~4:15 PM ET). Call once before opening or adding "
-        "risk-on US equity positions. Costs $0.05 USDC on Base per call."
+        "risk-on US equity positions. Costs $0.01 USDC on Base per call."
     )
     args_schema: Type[BaseModel] = RegimeCheckInput
 

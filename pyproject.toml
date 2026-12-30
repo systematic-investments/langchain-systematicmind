@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "langchain-systematicmind"
-version = "0.2.0"
+version = "0.2.1"
 description = "LangChain tools for SystematicMind Signal Intelligence — real-time BTC & equity market signals for AI agents."
 readme = "README.md"
 license = "MIT"
